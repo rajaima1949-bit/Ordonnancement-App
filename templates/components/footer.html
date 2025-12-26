@@ -1,12 +1,13 @@
 {% block content %}
 <style>
-    .footer-link {
-        background: #37517e;
+   .footer-link {
+        background: linear-gradient(135deg, #6279b2 0%, #4c5e8a 100%);
         color: #ffffff;
         padding: 2rem 0;
         text-align: center;
         position: relative;
         width: 100%;
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
     }
 
     .footer-link span {
@@ -19,14 +20,8 @@
         text-decoration: none;
         font-size: 1rem;
         font-weight: 500;
-        transition: all 0.3s ease;
         padding: 0.5rem 1rem;
-        border-radius: 4px;
-    }
-
-    .footer-link a:hover {
-        color: #e2e8f0;
-        transform: translateY(-1px);
+        border-radius: 25px;
     }
 
     @media (max-width: 768px) {
@@ -36,7 +31,25 @@
 
         .footer-link a {
             font-size: 0.9rem;
+            padding: 0.4rem 0.8rem;
         }
+    }
+
+    /* Subtle Background */
+    .footer-link::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(
+            45deg,
+            rgba(255,255,255,0.05),
+            rgba(255,255,255,0.02)
+        );
+        opacity: 0.5;
+        pointer-events: none;
     }
 </style>
 
